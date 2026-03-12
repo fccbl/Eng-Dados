@@ -16,3 +16,5 @@ Projeto de Engenharia de Dados para extrair e salvar informações de universida
 - `evidencia/` → print da execução da biblioteca Black  
 - `.gitignore` →  ignora a pasta do ambiente virtual e arquivos temporários
 
+## Alunos
+- Fabiana Lima e Renan Vanbasten
