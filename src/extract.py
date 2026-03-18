@@ -1,6 +1,7 @@
 import requests
 from typing import List, Dict, Any
 
+
 class Extract:
     """Classe para extrair dados de universidades de um país."""
 
@@ -17,11 +18,11 @@ class Extract:
         # Faz a requisição HTTP GET
         response = requests.get(url)
 
-        # Verifica se houve algum erro na requisição        
+        # Verifica se houve algum erro na requisição
         response.raise_for_status()
 
         # Converte a resposta JSON em lista de dicionários
         universities: List[Dict[str, Any]] = response.json()
-        
+
         # Retorna a lista de universidades
         return universities
